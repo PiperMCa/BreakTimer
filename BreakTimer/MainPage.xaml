@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BreakTimer.MainPage" x:Name = "ftmMain">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,0"
+            VerticalOptions="Center">
+
+            <Label x:Name = "lblDisplay" FontSize="35" Text = "BreakTime!" Margin = "0,0,0,145" HorizontalOptions="Center" />
+            <Button x:Name = "btn5" Text = "Take 5 minutes" Clicked="take5_OnClicked" />
+            <Button x:Name = "btn10" Text= "Take 10 minutes" Clicked="take10_OnClicked" />
+            <Button x:Name = "btn15" Text = "Take 15 minutes" Clicked="take15_OnClicked" />
+            <Button x:Name = "btnReset" Text = "Reset" Clicked="Reset_OnClicked" />
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
